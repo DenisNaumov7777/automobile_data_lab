@@ -1,0 +1,98 @@
+# ===============================
+# Python and Jupyter Ignore Rules
+# ===============================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Output files and cache
+*.log
+*.tmp
+*.out
+*.bak
+*.swp
+*.DS_Store
+*.dat
+*.pickle
+*.h5
+*.csv~
+
+# VSCode and PyCharm project settings
+.vscode/
+.idea/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Temporary files
+Thumbs.db
+Desktop.ini
+
+# Backup files
+*~
+*.bak
+*.orig
+
+# Compiled C extensions
+*.so
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Jupyter Notebook output
+*.nbconvert.ipynb
+
+# Auto-save and temporary notebook files
+*.ipynb_checkpoints
+*.autosave.ipynb
